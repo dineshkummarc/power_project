@@ -88,3 +88,8 @@ The test suite covers authentication, quotations, sales invoices, purchase bills
 - Import and reconcile approved QuickBooks exports.
 - Create a test quotation, accept it, convert it to an invoice, record a test payment, and confirm the ledger/report results before client go-live.
 - Configure email delivery separately if email sending is required; it is not assumed configured merely because documents are printable.
+
+## Login Credentials
+
+Username: pacocha.jaunita
+Password: password
